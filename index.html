@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grupo Global Brands S.A.C. | Envios de correos para mayor comunicación entre nuestros clientes">
+  <title>Grupo Global Brands - Correos</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components/card.css">
+  <link rel="stylesheet" href="css/animations/transitions.css">
+  <link rel="stylesheet" href="css/components/form.css">
+  <link rel="stylesheet" href="css/components/header.css">
+  <link rel="stylesheet" href="css/components/submit.css">
+  <link rel="stylesheet" href="css/components/select.css">
+  <link rel="stylesheet" href="css/components/notification.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Google Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <div class="form-card">
+    <!-- Header -->
+    <div class="form-header">
+      <button class="btn-top">Contáctanos</button>
+      <h2>¿Necesitas nuestros servicios?</h2>
+    </div>
+
+    <!-- Form -->
+    <form id="contact-form">
+      <div class="form-grid">
+        <input type="text" class="form-input" placeholder="Name" required>
+        <input type="email" class="form-input" placeholder="Email" required>
+        <input type="text" class="form-input" placeholder="Phone" required>
+        <input type="text" class="form-input" placeholder="Company" required>
+
+        <div class="select-wrapper">
+          <select class="form-input2 form-grid-full-2" required>
+            <option value="">Selecciona un área</option>
+            <option value="Transporte de Residuos de Construcción">Transporte de Residuos de Construcción</option>
+            <option value="Recolección de Escombros">Recolección de Escombros</option>
+            <option value="Alquiler de Maquinaria Pesada">Alquiler de Maquinaria Pesada</option>
+            <option value="Logística de Residuos">Logística de Residuos</option>
+            <option value="Disposición Final de Residuos">Disposición Final de Residuos</option>
+            <option value="Atención al Cliente">Atención al Cliente</option>
+            <option value="Otro Servicio">Otro Servicio</option>
+          </select>
+          <span class="material-icons select-arrow">expand_more</span>
+        </div>
+
+        <textarea class="form-input form-grid-full" placeholder="Message" required></textarea>
+      </div>
+
+      <!-- Submit -->
+      <div class="form-actions">
+        <button type="submit" class="btn-submit">
+          Enviar Formulario
+          <div class="btn-icon">
+            <span class="material-icons">arrow_forward</span>
+          </div>
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Elemento para mostrar notificaciones -->
+  <div id="notification-container"></div>
+
+  <!-- Main scripts -->
+  <script src="/public/form.js"></script>
+</body>
+</html>

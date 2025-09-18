@@ -1,0 +1,67 @@
+/* Contenedor */
+.select-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+/* Select estilizado (más largo) */
+.form-input2.form-grid-full-2 {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  background: rgb(0, 0, 0);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 30px;
+  color: #fff;
+  padding: 14px 45px 14px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  
+  width: 100%;
+  min-width: 200px;   /* 🔹 changed from 350px to 200px for better mobile responsiveness */
+}
+
+/* Flecha Google */
+.select-wrapper .select-arrow {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #fff;
+  pointer-events: none;
+  transition: transform 0.3s ease;
+}
+
+.select-wrapper select:focus + .select-arrow {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+/* Responsive adjustments for select */
+@media (max-width: 480px) {
+  .form-input2.form-grid-full-2 {
+    padding: 12px 35px 12px 15px;
+    font-size: 13px;
+  }
+  
+  .select-wrapper .select-arrow {
+    right: 15px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 320px) {
+  .form-input2.form-grid-full-2 {
+    padding: 10px 30px 10px 12px;
+    font-size: 12px;
+  }
+  
+  .select-wrapper .select-arrow {
+    right: 12px;
+    font-size: 16px;
+  }
+}
